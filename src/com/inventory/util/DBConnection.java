@@ -11,7 +11,7 @@ public class DBConnection {
 
     private static final String USER = "root";
 
-    private static final String PASSWORD = "Shital@1234";
+    private static final String PASSWORD = "Your_Password";
 
     public static Connection getConnection() throws SQLException {
 
